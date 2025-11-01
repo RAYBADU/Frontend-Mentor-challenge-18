@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Frontend Mentor | Coding Bootcamp Testimonials Slider</title>
+  </head>
+  <body class="font-[inter]">
+    <main class="min-h-screen flex justify-center items-center">
+      <div class="relative">
+        <img
+          src="./images/pattern-curve.svg"
+          alt=""
+          class="fixed bottom-0 left-0 max-md:left-0"
+        />
+        <img
+          src="./images/pattern-bg.svg"
+          alt=""
+          class="fixed right-0 top-32"
+        />
+      </div>
+
+      <!-- first card -->
+
+      <!-- card -->
+      <div
+        class="card w-[70rem] h-100 z-[1000] grid place-items-center md:grid-cols-2 px-4 shadow-xl bg-white max-md:h-auto max-md:w-[25rem] max-md:py-4"
+        id="first-card"
+      >
+        <!-- text -->
+        <div class="relative max-md:order-2 max-md:mt-8 max-md:text-center">
+          <p class="text-lg text-[hsl(240,38%,20%)] md:leading-relaxed">
+            “ I’ve been interested in coding for a while but never taken the
+            jump, until now. I couldn’t recommend this course enough. I’m now in
+            the job of my dreams and so excited about the future. ”
+          </p>
+          <div class="mt-8 text-lg">
+            <p class="inline max-md:block font-bold">Tanya Sinclair</p>
+            <p class="inline text-gray-400">UX Engineer</p>
+          </div>
+          <div>
+            <img
+              src="./images/pattern-quotes.svg"
+              alt=""
+              class="absolute top-[-80px] left-10 w-25 max-md:w-15 max-md:top-[-40px] max-md:z-[-1]"
+            />
+          </div>
+        </div>
+        <!-- image -->
+        <div class="relative max-md:order-1">
+          <img
+            src="./images/image-tanya.jpg"
+            alt=""
+            class="w-110 max-md:w-70 shadow-md"
+          />
+          <!-- buttons -->
+          <div
+            class="absolute -bottom-5 left-8 w-25 h-10 rounded-full flex justify-between px-4 shadow-xl bg-white max-md:left-22"
+          >
+            <button id="prev-btn">
+              <img src="./images/icon-prev.svg" alt="" class="cursor-pointer" />
+            </button>
+            <button id="next-btn">
+              <img src="./images/icon-next.svg" alt="" class="cursor-pointer" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- second card -->
+      <div
+        class="card w-[70rem] h-100 z-[1000] grid place-items-center md:grid-cols-2 px-4 shadow-xl bg-white max-md:h-auto max-md:w-[25rem] max-md:py-4 hidden"
+        id="second-card"
+      >
+        <!-- text -->
+        <div class="relative max-md:order-2 max-md:mt-8 max-md:text-center">
+          <p class="text-lg text-[hsl(240,38%,20%)] md:leading-relaxed">
+            “ If you want to lay the best foundation possible I’d recommend
+            taking this course. The depth the instructors go into is incredible.
+            I now feel so confident about starting up as a professional
+            developer. ”
+          </p>
+          <div class="mt-8 text-lg">
+            <p class="inline max-md:block font-bold">John Tarkpor</p>
+            <p class="inline text-gray-400">Junior Front-end Developer</p>
+          </div>
+          <div>
+            <img
+              src="./images/pattern-quotes.svg"
+              alt=""
+              class="absolute top-[-80px] left-10 w-25 max-md:w-15 max-md:top-[-40px] max-md:z-[-1]"
+            />
+          </div>
+        </div>
+        <!-- image -->
+        <div class="relative max-md:order-1">
+          <img
+            src="./images/image-john.jpg"
+            alt=""
+            class="w-110 max-md:w-70 shadow-md"
+          />
+          <!-- buttons -->
+          <div
+            class="absolute -bottom-5 left-8 w-25 h-10 rounded-full flex justify-between px-4 shadow-xl bg-white max-md:left-22"
+          >
+            <button id="second-prev-btn">
+              <img src="./images/icon-prev.svg" alt="" class="cursor-pointer" />
+            </button>
+            <button id="">
+              <img src="./images/icon-next.svg" alt="" class="cursor-pointer" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
